@@ -1,7 +1,7 @@
 1. What is hazing and why is it bad?
 Hazing/Bullying is the act of hurting/harming others physically or mentally for enjoyment.
 
-2.Does bullying or hazing happen in CS? When? Why?
+2. Does bullying or hazing happen in CS? When? Why?
 NO. Never. Because we're all friends.
 
 3. What is the Dunning-Kruger effect and how does it negatively impact CS?
