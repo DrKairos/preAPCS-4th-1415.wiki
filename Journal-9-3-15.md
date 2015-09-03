@@ -1,0 +1,1 @@
+The expectations regarding problem solving and writing programs in this class are to solve things by ourself without the help of others or the Internet. That way we can learn and apply these skills into things in life.
